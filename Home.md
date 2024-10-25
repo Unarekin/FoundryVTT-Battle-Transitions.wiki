@@ -29,5 +29,5 @@ For information about setting up a transition to be triggered automatically when
 - [Video](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Video)
 - [Wait](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Wait)
 
-# On Foundry V11 Support:
+# On Foundry V11 Support
 The module theoretically supports V11, but admittedly this isn't as thoroughly tested as V12.  Since we've started getting preview releases for V13, if you're still holding off on updating to V12, chances are any modules you use that *haven't* updated to be compatible with V12 aren't going to.
