@@ -1,3 +1,5 @@
+[Scaled-BilinearWipe.webm](https://github.com/user-attachments/assets/d4f7010c-a9d9-4b08-9592-e47a5fe97ea1)
+
 The **BilinearWipe** transition step is, as the name might suggest, very similar to running two `LinearWipe`s simultaneously from opposite ends of the screen.
 
 Creating a bilinear wipe can be accomplished by calling the `bilinearWipe` function on a `BattleTransition` object, and takes the following arguments:
