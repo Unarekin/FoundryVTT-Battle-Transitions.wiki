@@ -2,5 +2,11 @@ The [removeOverlay](https://unarekin.github.io/FoundryVTT-Battle-Transitions/cla
 
 This can be useful for things like hiding the overlay during the middle of the execution of another effect, such as a video.
 
+## Calling via Code
+```javascript
+new BattleTransition("Scene")
+    .removeOverlay()
+    .execute()
+```
 
 [API Documentation](https://unarekin.github.io/FoundryVTT-Battle-Transitions/classes/TransitionChain.TransitionChain.html#removeOverlay)
