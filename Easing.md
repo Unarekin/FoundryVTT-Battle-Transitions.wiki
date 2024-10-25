@@ -17,5 +17,6 @@ The following easings are supported:
 
 All of these functions aside from `none` have an `in`, `out`, and `inOut` version representing if it should be applied to the beginning, ending, or both.
 
-
 For a demonstration of each easing function, refer to [gsap's Ease Visualizer](https://gsap.com/docs/v3/Eases/)
+
+[API Documentation](https://unarekin.github.io/FoundryVTT-Battle-Transitions/types/types.Easing.html)
