@@ -1,5 +1,16 @@
 Battle Transitions seeks to provide a framework to create cool animated sequences when transitioning from one scene to another.  It accomplishes this by rendering a copy of the scene before activating the new one, placing it into an overlay layer, then activating the next scene and executing a series of shader effects on the overlay image.
 
+# Basic Use
+All methods to create effects start with creating a `BattleTransition` object, and end with a call to `execute()`.
+
+The following snippet will transition to a scene named "Scene" by fading the current scene into the next over the course of 1 second.
+```javascript
+new BattleTransition("Scene")
+    .fade(1000)
+    .execute();
+```
+Each of these effects can be chained one after the other to make more complex transitions.  Or, if you're feeling particularly spicy, you can also set up [parallel sequences](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Parallel-Transition-Sequences) to execute different effects at the same time.
+
 # Effects
 [Bilinear Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Bilinear-Wipe)
 
