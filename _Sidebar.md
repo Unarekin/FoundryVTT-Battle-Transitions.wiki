@@ -1,0 +1,1 @@
+[API Documentation](https://unarekin.github.io/FoundryVTT-Battle-Transitions/)
