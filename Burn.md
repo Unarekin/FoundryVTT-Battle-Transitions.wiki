@@ -11,4 +11,11 @@ Creating a burn effect is accomplished by calling the [burn](https://unarekin.gi
 - **burnSize**: Optional; A number representing the relative "size" of the burn holes.  Defaults to 1.3
 - **easing**: Optional; A string representing the [easing function](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Easing) to use when animating this effect's progress.  Defaults to "none"
 
+## Calling via Code
+```javascript
+new BattleTransition("Scene")
+    .burn(1000)
+    .execute()
+```
+
 [API Documentation](https://unarekin.github.io/FoundryVTT-Battle-Transitions/classes/TransitionChain.TransitionChain.html#burn)
