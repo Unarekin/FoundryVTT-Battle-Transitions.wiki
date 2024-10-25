@@ -13,5 +13,11 @@ To trigger this effect, call the [video](https://unarekin.github.io/FoundryVTT-B
 > [!NOTE]  
 > The Video effect is somewhat unique in that it creates a new PIXI object that is placed over the existing overlay.  This is to, theoretically, allow for easier chroma keying of a video once that feature is ready to be released.
 
+## Calling via Code
+```javascript
+new BattleTransition("Scene")
+    .video("/path/to/video.webm")
+    .execute()
+```
 
 [API Documentation](https://unarekin.github.io/FoundryVTT-Battle-Transitions/classes/TransitionChain.TransitionChain.html#video)
