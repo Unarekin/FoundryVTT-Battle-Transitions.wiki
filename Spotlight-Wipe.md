@@ -9,4 +9,11 @@ To trigger this effect, call the [spotlightWipe](https://unarekin.github.io/Foun
 - **background** Optional; [PIXI.ColorSource](https://pixijs.download/v7.4.2/docs/PIXI.html#ColorSource) or [PIXI.TextureSource](https://pixijs.download/v7.4.2/docs/PIXI.html#ImageSource) representing the background to expose during the wipe.  Defaults to "transparent"
 - **easing**: Optional; A string representing the [easing function](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Easing) to use when animating this effect's progress.  Defaults to "none"
 
+## Calling via Code
+```javascript
+new BattleTransition("Scene")
+    .spotlightWipe("top", "inside")
+    .execute()
+```
+
 [API Documentation](https://unarekin.github.io/FoundryVTT-Battle-Transitions/classes/TransitionChain.TransitionChain.html#spotlightWipe)
