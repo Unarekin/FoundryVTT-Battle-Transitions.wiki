@@ -11,4 +11,11 @@ The `macro` function takes only a single argument, that can take several forms:
 - The UUID of the macro
 - A reference to the [Macro](https://foundryvtt.com/api/classes/client.Macro.html) object
 
+## Calling via Code
+```javascript
+new BattleTransition("Scene")
+    .macro("Macro")
+    .execute()
+```
+
 [API Documentation](https://unarekin.github.io/FoundryVTT-Battle-Transitions/classes/TransitionChain.TransitionChain.html#macro)
