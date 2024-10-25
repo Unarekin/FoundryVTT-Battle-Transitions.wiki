@@ -11,6 +11,9 @@ new BattleTransition("Scene")
 ```
 Each of these effects can be chained one after the other to make more complex transitions.  Or, if you're feeling particularly spicy, you can also set up [parallel sequences](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Parallel-Transition-Sequences) to execute different effects at the same time.
 
+# Transition Configuration
+For information about setting up a transition to be triggered automatically when a scene is activated, or just for setting up preset sequences to be triggered manually, see the [Transition Configuration](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Transition-Configuration) page.
+
 # Effects
 [Bilinear Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Bilinear-Wipe)
 
