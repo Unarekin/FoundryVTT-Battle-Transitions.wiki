@@ -4,4 +4,11 @@ To trigger this, call the [wait](https://unarekin.github.io/FoundryVTT-Battle-Tr
 
 - **duration**: The number of milliseconds to wait.
 
+## Calling via Code
+```javascript
+new BattleTransition("Scene")
+    .wait(1000)
+    .execute()
+```
+
 [API Documentation](https://unarekin.github.io/FoundryVTT-Battle-Transitions/classes/TransitionChain.TransitionChain.html#wait)
