@@ -2,6 +2,8 @@ The basic functionality in Battle Transitions executes each step in **serial**, 
 
 To begin a parallel step, simply call `.parallel` on the sequence, and pass in a series of functions to be executed.  Each function will receive a single argument:  their own transition sequence.  Add steps to this sequence like you would any other, calling `.linearWipe`, `.fade`, etc.
 
+Please be aware that setting up parallel sequences in the settings interface is not currently supported, but is planned once I can cook up a way to handle it that isn't extremely complex and confusing to use.
+
 > [!IMPORTANT]  
 > When building parallel sequences, do **not** call `.execute` at the end, they will be executed automatically when appropriate.
 
