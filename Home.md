@@ -27,6 +27,9 @@ Battle Transitions adds a tab to the scene configuration interface, to allow you
 
 Even if it isn't automatically triggered, a transition configured on a scene can be manually triggered from the context menu for the scene's button in the navigation bar along the top of the screen.
 
+![image](https://github.com/user-attachments/assets/f6d5fe96-e6ef-4ab3-b335-4d6c0a7ac059)
+
+
 ## Transition Builder
 Using the [Transition Builder](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Transition-Builder) is similar to configuring a scene's settings, but is intended for one-off transitions that are immediately executed.  Otherwise, the workflow is the same.
 
