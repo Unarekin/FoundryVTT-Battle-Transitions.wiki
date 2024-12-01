@@ -1,4 +1,4 @@
-Some effects (currently only the [Radial Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Radial-Wipe) and Zoom effects) allow for centering on a particular point of the screen.
+Some effects (currently only the [Radial Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Radial-Wipe) and [Zoom](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Zoom) effects) allow for centering on a particular point of the screen.
 
 ![image](https://github.com/user-attachments/assets/a4798d59-271e-4436-b0fc-11b53e3b22d7)
 
@@ -11,3 +11,8 @@ There are several available options for how the effect's target is selected:
 - Ask Before Transition: Will prompt the user who triggers the transition for the actual target when the transition is triggered.
 
 Not every option will be displayed while configuring the transition effect's target, only those that make sense for the given situation.
+
+- In the Scene configuration interface, you will not be able to select tokens, tiles, drawings, or journal notes in the current scene as at that point we do not know the scene being transitioned from.
+- In the [Transition Builder](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Transition-Builder), you will not be able to choose the Ask option, as the transition will be executed after it is configured anyway.
+
+In either method, it will not give the option to select a token, tile, drawing, or journal note for a scene that does not have any present.
