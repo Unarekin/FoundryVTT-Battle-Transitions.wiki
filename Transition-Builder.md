@@ -1,4 +1,5 @@
-[TransitionBuilder.webm](https://github.com/user-attachments/assets/5a2282cc-186f-452b-be49-7ebf7ba91a00)
+[TransitionBuilder.webm](https://github.com/user-attachments/assets/a79e1349-bccf-4529-b2f0-142cc795a45d)
+
 
 The Transition Builder is a standalone form to build then execute a transition.  It has mostly the same functionality as the scene configuration interface, minus the option to export the transition or automatically trigger it.
 
