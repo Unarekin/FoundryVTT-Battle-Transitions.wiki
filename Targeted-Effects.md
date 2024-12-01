@@ -2,6 +2,9 @@ Some effects (currently only the [Radial Wipe](https://github.com/Unarekin/Found
 
 ![image](https://github.com/user-attachments/assets/a4798d59-271e-4436-b0fc-11b53e3b22d7)
 
+![image](https://github.com/user-attachments/assets/ba821756-6e50-4c1a-8003-1f2259011b4d)
+
+
 There are several available options for how the effect's target is selected:
 - Screen point: A specified point on the screen, normalized from 0-1.  IE 0,0 is the top left, 0.5,0.5 is the center, 1,1 is the bottom right
 - Token, Tile, or Drawing in the current scene:  Will center the effect on the middle point of a specified token, tile, or drawing in the scene being left
