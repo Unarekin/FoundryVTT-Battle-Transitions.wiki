@@ -1,33 +1,33 @@
-Battle Transitions seeks to provide a framework to create cool animated sequences when transitioning from one scene to another.  It accomplishes this by rendering a copy of the scene before activating the new one, placing it into an overlay layer, then activating the next scene and executing a series of shader effects on the overlay image.
+Battle Transition provides tools to create dynamic transitions between scenes, inspired by JPRG-style games, from simple screen wipes to some more complicated screen altering shenanigans.
 
 # Basic Use
-All methods to create effects start with creating a `BattleTransition` object, and end with a call to `execute()`.
+There are three main methods for triggering a transition:  Via macro, by configuring it directly on the scene's settings, or via the Transition Builder.
 
-The following snippet will transition to a scene named "Scene" by fading the current scene into the next over the course of 1 second.
+## Macros
+Triggering a transition via macro is done by first creating a `BattleTransition` object, then chaining a series of methods for each step of the animation, then finally a call to `execute()`.  If you're familiar with [Sequencer](https://foundryvtt.com/packages/sequencer), you'll likely find the syntax familiar.
+
+For example, this snippet:
 ```javascript
-new BattleTransition("Scene")
-    .fade(1000)
-    .execute();
+new BattleTransition("Scene 2")
+  .linearWipe("left", 1000, "black")
+  .wait(500)
+  .linearWipe("left")
+  .execute();
 ```
-Each of these effects can be chained one after the other to make more complex transitions.  Or, if you're feeling particularly spicy, you can also set up [parallel sequences](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Parallel-Transition-Sequences) to execute different effects at the same time.
+will produce the following effect:
 
-# Transition Configuration
-For information about setting up a transition to be triggered automatically when a scene is activated, or just for setting up preset sequences to be triggered manually, see the [Transition Configuration](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Transition-Configuration) page.
+[DoubleWipe.webm](https://github.com/user-attachments/assets/5ec9157e-0da9-485c-a278-1ab82945f505)
 
-# Effects
-- [Bilinear Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Bilinear-Wipe)
-- [Burn](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Burn)
-- [Clock Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Clock-Wipe)
-- [Diamond Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Diamond-Wipe)
-- [Fade](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Fade)
-- [Linear Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Linear-Wipe)
-- [Macro](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Macro)
-- [Radial Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Radial-Wipe)
-- [Sound](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Sound)
-- [Spotlight Wipe](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Spotlight-Wipe)
-- [Texture Swap](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Texture-Swap)
-- [Video](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Video)
-- [Wait](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Wait)
+For additional information, see the documentation for individual effect types.
 
-# On Foundry V11 Support
-The module theoretically supports V11, but admittedly this isn't as thoroughly tested as V12.  Since we've started getting preview releases for V13, if you're still holding off on updating to V12, chances are any modules you use that *haven't* updated to be compatible with V12 aren't going to.
+## Scene Configuration
+Battle Transitions adds a tab to the scene configuration interface, to allow you to preset a transition for a specific scene, including the ability to have it automatically trigger any time the scene is activated.
+
+![image](https://github.com/user-attachments/assets/67281649-12d0-43a3-8009-712411b49e91)
+
+Even if it isn't automatically triggered, a transition configured on a scene can be manually triggered from the context menu for the scene's button in the navigation bar along the top of the screen.
+
+## Transition Builder
+Using the Transition Builder is similar to configuring a scene's settings, but is intended for one-off transitions that are immediately executed.  Otherwise, the workflow is the same.
+
+![image](https://github.com/user-attachments/assets/a68a3c22-c9ef-402d-9422-48c7f631b611)
