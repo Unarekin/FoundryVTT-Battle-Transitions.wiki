@@ -36,7 +36,7 @@ The function takes three arguments:
 - **callback** A function that is executed to build the sequence itself, similar to how a [parallel sequence](https://github.com/Unarekin/FoundryVTT-Battle-Transitions/wiki/Parallel-Transition-Sequences) is created.
 
 > [!IMPORTANT]  
-> When building a repeated sequence, do **not** call `.execute` at the end, they will be executed automatically when appropriate.
+> When building a repeated sequence, do **not** call `.execute` at the end, it will be executed automatically when appropriate.
 
 
 [API Documentation](https://unarekin.github.io/FoundryVTT-Battle-Transitions/classes/BattleTransition.BattleTransition.html#repeat)
