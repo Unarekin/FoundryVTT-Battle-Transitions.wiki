@@ -8,6 +8,7 @@ Each transition type allows for configuring the basic options when it's triggere
 
 Don't want to automatically trigger the sequence when the scene is activated?  That's fine, you can trigger it with the context menu on the navigation bar.
 ![image](https://github.com/user-attachments/assets/67140e74-2526-4136-92ab-aea0bf38608b)
+
 Or via a script macro
 ```javascript
 BattleTransition.TriggerForScene("Scene");
