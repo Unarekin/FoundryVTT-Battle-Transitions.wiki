@@ -9,7 +9,22 @@ Please be aware that setting up parallel sequences in the settings interface is 
 
 Any number of sequences can be run in parallel, and the main transition sequence will wait for them all to finish before moving on to the next step.
 
-**Nested Parallel Sequences**
+# Nested Parallel Sequences
 
 It's perfectly possible to nest multiple transition sequences in parallel.  As you might expect, this can get quite complicated.
+
+
+# Dual Style and Reversible Transition Effects
+Several transition effects are are considered "dual style" (which, admittedly, is probably not the most intuitive name) and can be executed on the prerendered overlay as per usual, *and/or* the underlying scene itself, as well.  In addition, most transition effects, including all of the dual style ones, are also *reversible*, meaning they can be run backwards.
+
+This is especially effective when used together with the Hide Overlay transition step and a parallel sequence!
+```javascript
+new BattleTransition("Scene 2")
+  .parallel(
+    sequence => sequence.pixelate(100, 1000, "none", 2).reverse(),
+    sequence => sequence.wait(500).hideOverlay()
+  ).execute()
+```
+Produces this:
+[DualPixelate.webm](https://github.com/user-attachments/assets/ccb817a7-2d81-4e15-a727-128ae085ef69)
 
