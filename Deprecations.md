@@ -21,7 +21,7 @@ The following methods are affected:
 - [melt](Melt)
 - [pixelate](Pixelate)
 - [radialWipe](Radial-Wipe)
-- [sound]
+- [sound](Sound)
 - [spiralShutter](Spiral-Shutter)
 - [spiralWipe](Spiral-Wipe)
 - [spotlightWipe](Spotlight-Wipe)
