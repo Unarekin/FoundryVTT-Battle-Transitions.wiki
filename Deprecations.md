@@ -4,11 +4,31 @@ As transitions have grown in complexity and gained more options over time, maint
 
 As such, step function signatures with multiple arguments for each configurable option are deprecated in favor of variants that pass a partial configuration object directly.
 
-## Angular Wipe
-**Example:**
-```js
-// Deprecated
-new BattleTransition("Scene").angularWipe(1000);
-// Becomes:
-new BattleTransition("Scene").angularWipe({duration: 1000});
-```
+The following methods are affected:
+- angularWipe
+- barWipe
+- bilinearWipe
+- bossSplash
+- burn
+- clockWipe
+- diamondWipe
+- fade
+- flash
+- hueShift
+- linearWipe
+- loadingTip
+- macro
+- melt
+- pixelate
+- radialWipe
+- sound
+- spiralShutter
+- spiralWipe
+- spotlightWipe
+- startPlaylist
+- textureSwap
+- video
+- wait
+- waveWipe
+- zoom
+- zoomBlur
