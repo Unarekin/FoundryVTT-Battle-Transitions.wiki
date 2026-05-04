@@ -8,7 +8,6 @@ The following methods are affected:
 - [angularWipe](Angular-Wipe)
 - [barWipe](Bar-Wipe)
 - [bilinearWipe](Bilinear-Wipe)
-- [bossSplash](Boss-Splash)
 - [burn](Burn)
 - [clockWipe](Clock-Wipe)
 - [diamondWipe](Diamond-Wipe)
