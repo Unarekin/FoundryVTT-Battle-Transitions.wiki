@@ -5,7 +5,7 @@ As transitions have grown in complexity and gained more options over time, maint
 As such, step function signatures with multiple arguments for each configurable option are deprecated in favor of variants that pass a partial configuration object directly.
 
 The following methods are affected:
-- [Angular-Wipe](angularWipe)
+- [angularWipe](Angular-Wipe)
 - barWipe
 - bilinearWipe
 - bossSplash
