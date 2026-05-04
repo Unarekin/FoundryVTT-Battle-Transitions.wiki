@@ -27,7 +27,6 @@ The following methods are affected:
 - [startPlaylist](Start-Playlist)
 - [textureSwap](Texture-Swap)
 - [video](Video)
-- [wait](Wait)
 - [waveWipe](Wave-Wipe)
 - [zoom](Zoom)
 - [zoomBlur](Zoom-&-Blur)
